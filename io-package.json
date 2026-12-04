@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "ikettle2",
-    "version": "1.0.11",
+    "version": "1.0.12",
     "news": {
+      "1.0.12": {
+        "en": "* Optional third calibration point for the empty kettle\n* Treat 127 °C as kettle off the base\n* Fix connection handling and water level\n* Update from template: X0000-setupAutomergeDependabot\n* Update from template: X0000-updateNodeJsAtTestAndRelease-22to26\n* chore(deps): bump @iobroker/adapter-core from 3.3.2 to 3.4.3\n* chore(deps): bump actions/setup-node from 6 to 7\n* chore(deps): bump actions/checkout from 6 to 7\n* chore(deps): bump ioBroker/testing-action-check from 1 to 2\n* Update from template: W0086-updateTsconfigNode",
+        "de": "Abhängigkeiten aktualisiert",
+        "ru": "Обновлены зависимости",
+        "pt": "Dependências atualizadas",
+        "nl": "Afhankelijkheden bijgewerkt",
+        "fr": "Dépendances mises à jour",
+        "it": "Dipendenze aggiornate",
+        "es": "Dependencias actualizadas",
+        "pl": "Zaktualizowano zależności",
+        "uk": "Оновлено залежності",
+        "zh-cn": "更新依赖"
+      },
       "1.0.11": {
         "en": "* chore(deps-dev): bump @types/node from 25.9.8 to 25.9.9",
         "de": "Abhängigkeiten aktualisiert",
