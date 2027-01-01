@@ -159,7 +159,7 @@ The raw value moves by a few units, so read it after the kettle stood still for 
 ## License
 MIT License
 
-Copyright (c) 2021-2026 Jey Cee <jey-cee@live.com>
+Copyright (c) 2021-2027 Jey Cee <jey-cee@live.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
